@@ -1,7 +1,7 @@
 {
   "name": "nurbakhyt-63-invitation",
   "version": "1.0.0",
-  "description": "Нұрбақыт — 63 жас Зейнет той шақырту сайты және RSVP әкімші панелі",
+  "description": " тойға шақырту сайты және RSVP әкімші панелі",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"
